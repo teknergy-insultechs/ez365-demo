@@ -1,0 +1,1 @@
+var e={CURRENT:`0-30`,D31_60:`31-60`,D61_90:`61-90`,D90_PLUS:`90+`,NO_DUE_DATE:`no-due-date`},t={[e.CURRENT]:`Current (0 – 30 days)`,[e.D31_60]:`31 – 60 days`,[e.D61_90]:`61 – 90 days`,[e.D90_PLUS]:`90+ days`,[e.NO_DUE_DATE]:`Sin vencimiento`},n=[e.CURRENT,e.D31_60,e.D61_90,e.D90_PLUS];export{t as n,n as r,e as t};

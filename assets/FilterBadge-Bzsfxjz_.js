@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DSr1VPkp.js";var t=e(),n=({active:e=!1,children:n})=>(0,t.jsxs)(`span`,{className:`filter-badge-wrapper`,children:[n,e&&(0,t.jsx)(`span`,{className:`filter-badge-dot`,"aria-hidden":`true`})]});export{n as t};

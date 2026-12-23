@@ -1,1 +1,0 @@
-import{r as e}from"./usePermission-cke0GyJ7.js";var t=t=>e({BASE_URL:`/ez365-demo/`,DEV:!1,MODE:`demo`,PROD:!0,SSR:!1,VITE_API_BASE_URL:`https://demo.invalid`,VITE_GOOGLE_MAPS_API_KEY:``,VITE_STRIPE_PUBLIC_KEY:``},t),n=e=>t(e);export{n,t};

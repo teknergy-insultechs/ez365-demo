@@ -1,0 +1,1 @@
+var e=e=>Number((e*100).toFixed(1)),t=t=>Number.isFinite(t)?`${e(t)}%`:`—`,n=t=>{if(!Number.isFinite(t))return`—`;let n=e(t);return`${n>0?`+`:``}${n===0?0:n}%`},r=e=>Number.isFinite(e)?`${n(e)} vs previous period`:`—`;export{t as n,r as t};

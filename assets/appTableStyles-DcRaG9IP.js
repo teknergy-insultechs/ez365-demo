@@ -1,0 +1,1 @@
+import{t as e}from"./dataTableStyles-CSMujiRI.js";var t={...e,rows:{...e.rows,style:{...e.rows.style,color:`#212529`}}};export{t};

@@ -1,0 +1,1 @@
+var e=`mb-0 fw-bold`,t={color:`#ffffff`,opacity:.85,fontSize:`0.7rem`};export{t as n,e as t};

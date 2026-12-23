@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DSr1VPkp.js";import{n as t,t as n}from"./createCatalogService-BM2HP4RC.js";var r=n({endpoint:`/api/Banks`,idField:`bank_id`}),i=e();function a(){return(0,i.jsx)(t,{title:`Banks`,newLabel:`New Bank`,singularLabel:`Bank`,idField:`bank_id`,hasDescription:!0,service:r,permissionModule:`Banks`})}export{a as default};

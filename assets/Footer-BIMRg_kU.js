@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DSr1VPkp.js";import{t}from"./Col-Bn17E8YU.js";import{t as n}from"./Row-BXW7N1rG.js";var r=e();function i(){let e=new Date().getFullYear();return(0,r.jsx)(`footer`,{className:`footer`,children:(0,r.jsx)(`div`,{className:`container-fluid`,children:(0,r.jsx)(n,{children:(0,r.jsxs)(t,{md:6,children:[e,` - Insultechs`]})})})})}export{i as default};

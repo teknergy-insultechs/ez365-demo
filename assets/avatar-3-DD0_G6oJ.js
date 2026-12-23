@@ -1,0 +1,1 @@
+var e=`/ez365-demo/assets/avatar-3-BesnTS78.jpg`;export{e as t};

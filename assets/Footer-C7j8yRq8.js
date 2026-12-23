@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-BHSke48Z.js";import{n as t,t as n}from"./Row-D2lgxoTX.js";var r=e();function i(){let e=new Date().getFullYear();return(0,r.jsx)(`footer`,{className:`footer`,children:(0,r.jsx)(`div`,{className:`container-fluid`,children:(0,r.jsx)(n,{children:(0,r.jsxs)(t,{md:6,children:[e,` - Insultechs`]})})})})}export{i as default};

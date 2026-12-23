@@ -1,0 +1,1 @@
+function e(...e){return e.filter(e=>e!=null).reduce((e,t)=>{if(typeof t!=`function`)throw Error(`Invalid Argument Type, must only provide functions, undefined, or null.`);return e===null?t:function(...n){e.apply(this,n),t.apply(this,n)}},null)}export{e as t};

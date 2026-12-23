@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime-C0FnF6B9.js";import{n as t}from"./jsx-runtime-DSr1VPkp.js";var n=e(t()).createContext(null);n.displayName=`InputGroupContext`;export{n as t};

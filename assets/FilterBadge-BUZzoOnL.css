@@ -1,0 +1,1 @@
+.filter-badge-wrapper{display:inline-flex;position:relative}.filter-badge-dot{background:var(--bs-danger,#dc3545);border:2px solid var(--color-surface,#fff);pointer-events:none;border-radius:50%;width:13px;height:13px;position:absolute;top:-5px;right:-5px;box-shadow:0 0 0 1px #dc354566}

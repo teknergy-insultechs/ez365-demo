@@ -1,0 +1,1 @@
+var e=`/ez365-demo/assets/login-hero-By3UUXye.png`,t=`/ez365-demo/assets/logo_circular-DOhOaoyV.png`;export{e as n,t};
