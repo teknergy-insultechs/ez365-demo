@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-DSr1VPkp.js";import{t}from"./PageBreadcrumb-CRNipuCg.js";import"./components-BnoRVODs.js";var n=e(),r=()=>(0,n.jsx)(t,{title:`Starter Page`,subName:`Pages`});export{r as default};

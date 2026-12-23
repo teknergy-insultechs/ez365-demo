@@ -1,0 +1,1 @@
+import{r as e}from"./apiError-DZizAmxC.js";var t=`/api/ComplianceReports`,n=({fromDate:n,toDate:r,employeeId:i})=>e.get(`${t}/sent-alerts`,{params:{from_date:n,to_date:r,employee_id:i||void 0}}),r=({employeeId:n,fromDate:r,toDate:i})=>e.get(`${t}/time-card-print`,{params:{employee_id:n,from_date:r,to_date:i}});export{r as n,n as t};
